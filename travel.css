@@ -1,0 +1,71 @@
+.hero {
+  background: center/cover no-repeat;
+  height: 800px;
+  padding: 0 15px;
+  text-shadow: 2px 2px 4px #000;
+  overflow: hidden;
+
+
+}
+.logo{
+    height: 50px;
+    margin-left: 50px;
+    border-radius: 50%;
+}
+.hero-video {
+  position: absolute;
+  top: 55%;
+  left: 50%;
+  width: 100%;
+  height: 800px;
+  object-fit: cover;
+  transform: translate(-50%, -50%);
+  z-index: -1;
+}
+.btn{
+    background: none;
+    border: #000;
+}
+.btn:hover{
+    background-color: blanchedalmond;
+}
+
+
+.hero p {
+  color: white;
+}
+
+.card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+footer .social-icons i {
+  font-size: 24px;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    height: 400px;
+    text-align: center;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  .hero .btn {
+    font-size: 1rem;
+    padding: 10px 20px;
+  }
+
+  footer .social-icons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}
